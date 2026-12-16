@@ -31,3 +31,19 @@ Sitio estático responsive creado con HTML5, CSS3 y JavaScript. No requiere base
 
 ## Nota académica
 Vercel permite desplegar el sitio públicamente sin contratar el plan de alojamiento indicado en la guía. Sin embargo, no equivale a HostSo/cPanel y la rúbrica del examen menciona específicamente HostSo. El equipo debe presentar Vercel como la alternativa gratuita utilizada, sin afirmar que se contrató HostSo.
+
+
+## Mejoras incorporadas
+
+- Imágenes editoriales originales para las cuatro categorías deportivas.
+- Navegación con sección adicional de ubicación y enlace preparado para Google Business Profile.
+- Indicador de sección activa en el menú.
+- Modal de detalle al seleccionar una tarjeta del catálogo.
+- Consulta individual por WhatsApp desde el modal y desde cada producto.
+- Datos estructurados básicos para SEO local mediante JSON-LD.
+- Atributos `alt` descriptivos para las imágenes.
+- Guía `GUIA_GOOGLE_BUSINESS.md` con los pasos y evidencias del requisito de Google.
+
+## Datos que todavía deben reemplazarse
+
+Antes de presentar el proyecto, actualicen en `js/script.js` el número real de WhatsApp y la constante `GOOGLE_PROFILE_URL`. En `index.html` deben colocar también los enlaces oficiales de Instagram y Facebook. La dirección, horarios, categoría, fotografías del negocio y cualquier dato del perfil de Google deben ser confirmados por el propietario.
