@@ -7,6 +7,10 @@
   <meta name="description" content="Encontrá camisetas deportivas de fútbol, MLB, NBA y Fórmula 1 en Fuera de Juego. Explorá el catálogo y consultá disponibilidad por WhatsApp.">
   <meta name="keywords" content="Fuera de Juego, camisetas deportivas, camisetas de fútbol, jerseys, MLB, NBA, Fórmula 1, Nicaragua">
   <meta name="author" content="Equipo Fuera de Juego">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="NI-MN">
+  <meta name="geo.placename" content="Managua, Nicaragua">
+  <link rel="canonical" href="https://fueradejuego.vercel.app/">
   <meta property="og:title" content="Fuera de Juego | Tu pasión, tu camiseta">
   <meta property="og:description" content="Camisetas y cultura deportiva en un solo lugar. Explorá nuestro catálogo.">
   <meta property="og:type" content="website">
@@ -22,7 +26,7 @@
     </a>
     <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
-      <a href="#inicio">Inicio</a><a href="#categorias">Categorías</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#contacto" class="nav-cta">Contactanos <span>↗</span></a>
+      <a href="#inicio">Inicio</a><a href="#categorias">Categorías</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#referentes">Referentes</a><a href="#ubicacion">Ubicación</a><a href="#contacto" class="nav-cta">Contactanos <span>↗</span></a>
     </nav>
   </header>
 
@@ -49,10 +53,10 @@
     <section class="category-section section-pad" id="categorias">
       <div class="section-heading"><div><p class="eyebrow">01 / NUESTRAS CATEGORÍAS</p><h2>UN MUNDO DE<br><em>AFICIÓN.</em></h2></div><p class="section-intro">Cuatro formas distintas de sentir la competencia. Elegí tu deporte y encontrá los colores que te representan.</p></div>
       <div class="category-grid">
-        <a class="category-card cat-football" href="#catalogo" data-jump="futbol"><span class="cat-index">01</span><div class="cat-icon">⚽</div><div><h3>FÚTBOL</h3><p>Clubes y selecciones</p></div><span class="cat-arrow">↗</span></a>
-        <a class="category-card cat-mlb" href="#catalogo" data-jump="mlb"><span class="cat-index">02</span><div class="cat-icon">⚾</div><div><h3>MLB</h3><p>Béisbol y tradición</p></div><span class="cat-arrow">↗</span></a>
-        <a class="category-card cat-nba" href="#catalogo" data-jump="nba"><span class="cat-index">03</span><div class="cat-icon">🏀</div><div><h3>NBA</h3><p>Basket y cultura</p></div><span class="cat-arrow">↗</span></a>
-        <a class="category-card cat-f1" href="#catalogo" data-jump="f1"><span class="cat-index">04</span><div class="cat-icon">🏁</div><div><h3>FÓRMULA 1</h3><p>Velocidad y equipos</p></div><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-football" href="#catalogo" data-jump="futbol"><img src="assets/category-futbol.jpg" alt="Camiseta de fútbol genérica sobre un banco deportivo"><span class="cat-index">01</span><div class="cat-icon">⚽</div><div><h3>FÚTBOL</h3><p>Clubes y selecciones</p></div><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-mlb" href="#catalogo" data-jump="mlb"><img src="assets/category-mlb.jpg" alt="Jersey de béisbol genérico junto a una pelota y un bate"><span class="cat-index">02</span><div class="cat-icon">⚾</div><div><h3>MLB</h3><p>Béisbol y tradición</p></div><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-nba" href="#catalogo" data-jump="nba"><img src="assets/category-nba.jpg" alt="Jersey de baloncesto genérico en una cancha urbana"><span class="cat-index">03</span><div class="cat-icon">🏀</div><div><h3>NBA</h3><p>Basket y cultura</p></div><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-f1" href="#catalogo" data-jump="f1"><img src="assets/category-f1.jpg" alt="Chaqueta y guantes de carreras en un pit lane"><span class="cat-index">04</span><div class="cat-icon">🏁</div><div><h3>FÓRMULA 1</h3><p>Velocidad y equipos</p></div><span class="cat-arrow">↗</span></a>
       </div>
     </section>
 
@@ -71,12 +75,42 @@
       <div class="empty-state" id="emptyState" hidden>No encontramos resultados. Probá con otra búsqueda o categoría.</div>
     </section>
 
+    <section class="athletes-section section-pad" id="referentes">
+      <div class="section-heading"><div><p class="eyebrow">03 / REFERENTES DEL DEPORTE</p><h2>ÍDOLOS QUE<br><em>INSPIRAN.</em></h2></div><p class="section-intro">Una selección editorial para conectar cada categoría con figuras y momentos que forman parte de la cultura deportiva. Las fotografías se utilizan con atribución y no representan patrocinio.</p></div>
+      <div class="athlete-grid">
+        <article class="athlete-card athlete-football"><img src="assets/people/cristiano-ronaldo.jpg" alt="Cristiano Ronaldo con la selección de Portugal"><div class="athlete-overlay"><span>FÚTBOL / CLUBES EUROPEOS</span><h3>CRISTIANO<br>RONALDO</h3><small>Inspiración para camisetas de fútbol, Real Madrid y Barça</small></div></article>
+        <article class="athlete-card athlete-basket"><img src="assets/people/stephen-curry.jpg" alt="Stephen Curry jugando baloncesto"><div class="athlete-overlay"><span>NBA / BASKET CULTURE</span><h3>STEPHEN<br>CURRY</h3><small>Precisión, energía y cultura de cancha</small></div></article>
+        <article class="athlete-card athlete-real"><img src="assets/people/karim-benzema-real-madrid.jpg" alt="Karim Benzema con el uniforme del Real Madrid"><div class="athlete-overlay"><span>REAL MADRID / FÚTBOL</span><h3>REAL<br>MADRID</h3><small>Historia, elegancia y camisetas blancas</small></div></article>
+        <article class="athlete-card athlete-barca"><img src="assets/people/lionel-messi-barcelona.jpg" alt="Lionel Messi con el FC Barcelona"><div class="athlete-overlay"><span>FC BARCELONA / FÚTBOL</span><h3>FC<br>BARÇA</h3><small>Identidad, cantera y cultura blaugrana</small></div></article>
+        <article class="athlete-card athlete-real"><img src="assets/people/real-madrid-equipo.jpg" alt="Jugadores del Real Madrid celebrando un partido"><div class="athlete-overlay"><span>REAL MADRID / EQUIPO</span><h3>LOS<br>BLANCOS</h3><small>Una historia que también se viste</small></div></article>
+        <article class="athlete-card athlete-barca"><img src="assets/people/barcelona-equipo.jpg" alt="Equipo del FC Barcelona en un partido"><div class="athlete-overlay"><span>FC BARCELONA / EQUIPO</span><h3>BLAU<br>GRANA</h3><small>Pasión, identidad y fútbol de club</small></div></article>
+        <article class="athlete-card athlete-nicaragua"><img src="assets/people/norchad-omier.jpg" alt="Norchad Omier jugando baloncesto"><div class="athlete-overlay"><span>NICARAGUA / ORGULLO</span><h3>NORCHAD<br>OMIER</h3><small>Talento nicaragüense que inspira a la nueva generación</small></div></article>
+        <article class="athlete-card athlete-baseball"><img src="assets/people/mlb-dodgers-nationals.jpg" alt="Acción de un partido de béisbol entre Dodgers y Nationals"><div class="athlete-overlay"><span>MLB / BASEBALL CULTURE</span><h3>MLB<br>GAME DAY</h3><small>Tradición, uniforme y emoción de estadio</small></div></article>
+        <article class="athlete-card athlete-football"><img src="assets/people/kylian-mbappe.jpg" alt="Kylian Mbappé con la selección de Francia"><div class="athlete-overlay"><span>FÚTBOL / NUEVA GENERACIÓN</span><h3>KYLIAN<br>MBAPPÉ</h3><small>Velocidad y mentalidad ganadora</small></div></article>
+        <article class="athlete-card athlete-basket"><img src="assets/people/lebron-james.jpg" alt="LeBron James jugando baloncesto"><div class="athlete-overlay"><span>NBA / LEGENDS</span><h3>LEBRON<br>JAMES</h3><small>Presencia, liderazgo y cultura NBA</small></div></article>
+      </div>
+      <p class="catalog-note">Fotografías con licencia abierta y créditos disponibles en <a href="CREDITOS_IMAGENES.md">CREDITOS_IMAGENES.md</a>. Para logos oficiales de clubes o fotografías comerciales, obtengan autorización antes de publicarlos.</p>
+    </section>
+
+    <section class="location-section section-pad" id="ubicacion">
+      <div class="location-copy"><p class="eyebrow">05 / PRESENCIA LOCAL</p><h2>ENCONTRANOS<br><em>EN GOOGLE.</em></h2><p>Esta sección está preparada para enlazar el Perfil de Negocio de Google del emprendimiento. Antes de publicar, el propietario debe confirmar dirección, horarios, teléfono y autorizar la administración del perfil.</p><a class="btn btn-primary" id="googleProfileLink" href="#" target="_blank" rel="noopener">Abrir perfil de Google <span>↗</span></a></div>
+      <div class="location-card"><div class="map-placeholder"><span class="map-pin">●</span><span class="map-grid"></span><strong>MANAGUA, NICARAGUA</strong><small>Ubicación pendiente de confirmar</small></div><div class="location-checks"><span>✓ Nombre oficial</span><span>✓ Categoría del negocio</span><span>✓ Horarios y contacto</span><span>✓ Fotografías autorizadas</span></div></div>
+    </section>
+
     <section class="manifesto" id="nosotros"><div class="manifesto-mark">FJ</div><div class="manifesto-content"><p class="eyebrow">03 / NUESTRA ESENCIA</p><h2>NO ES SOLO<br>UNA CAMISETA.<br><em>ES IDENTIDAD.</em></h2><p>Fuera de Juego conecta a los aficionados con aquello que los mueve: sus equipos, sus colores y los momentos que hacen especial cada competencia. Una propuesta digital para descubrir opciones deportivas y consultar de forma sencilla.</p><a class="btn btn-light" href="#contacto">Hablemos de deporte <span>↗</span></a></div><div class="manifesto-side">FAN<br>FIRST<br>ALWAYS</div></section>
 
     <section class="contact-section section-pad" id="contacto"><div class="contact-left"><p class="eyebrow">04 / CONTACTO</p><h2>¿LISTO PARA<br><em>JUGAR?</em></h2><p>Escribinos para consultar por modelos, tallas y disponibilidad. Encontrá tu próxima camiseta favorita.</p><a class="btn btn-primary" id="whatsappMain" href="#" target="_blank" rel="noopener">Consultar por WhatsApp <span>↗</span></a></div><div class="contact-card"><div class="contact-card-top"><span>FUERA DE JUEGO</span><span>NICARAGUA 🇳🇮</span></div><div class="contact-ball">✳</div><h3>LA PASIÓN<br>SE COMPARTE.</h3><p>Seguinos en redes sociales y descubrí las novedades del mundo deportivo.</p><div class="social-links"><a href="#" aria-label="Instagram pendiente de configurar">INSTAGRAM ↗</a><a href="#" aria-label="Facebook pendiente de configurar">FACEBOOK ↗</a></div><small class="pending-data">Enlaces y datos de contacto pendientes de validación por el equipo.</small></div></section>
   </main>
 
+  <div class="product-modal" id="productModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card"><button class="modal-close" type="button" data-close-modal aria-label="Cerrar detalle">×</button><span class="product-tag" id="modalCategory">CATÁLOGO</span><div class="modal-art" id="modalArt"></div><div class="modal-copy"><p class="eyebrow">DETALLE DE PRODUCTO</p><h2 id="modalTitle">Producto</h2><p id="modalDescription">Consultá tallas, colores y disponibilidad directamente con Fuera de Juego.</p><a class="btn btn-primary" id="modalWhatsapp" href="#" target="_blank" rel="noopener">Consultar por WhatsApp <span>↗</span></a></div></div>
+  </div>
+
   <footer class="site-footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">FJ</span><span class="brand-name">FUERA <b>DE JUEGO</b><small>SPORTS CULTURE</small></span></a><p>Tu pasión, tu camiseta.</p><span>© <span id="year"></span> FUERA DE JUEGO. PROYECTO ACADÉMICO.</span></footer>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ClothingStore","name":"Fuera de Juego","description":"Tienda de camisetas y cultura deportiva en Nicaragua.","url":"https://fueradejuego.vercel.app/","address":{"@type":"PostalAddress","addressLocality":"Managua","addressCountry":"NI"},"sameAs":[]}
+  </script>
   <script src="js/script.js"></script>
 </body>
 </html>

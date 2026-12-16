@@ -1,5 +1,6 @@
 // Configuración pendiente: reemplazar por el WhatsApp oficial del negocio, solo dígitos con código de país.
-const WHATSAPP_NUMBER = '50500000000'; // CAMBIAR antes de publicar
+const WHATSAPP_NUMBER = '50586595942'; // Reemplazar por el número real antes de publicar
+const GOOGLE_PROFILE_URL = ''; // Pegar aquí la URL oficial del Perfil de Negocio de Google
 const menuToggle = document.getElementById('menuToggle');
 const mainNav = document.getElementById('mainNav');
 menuToggle.addEventListener('click', () => {
@@ -49,3 +50,46 @@ document.querySelectorAll('.product-query').forEach(button => button.addEventLis
   window.open(whatsappUrl(button.dataset.product), '_blank', 'noopener,noreferrer');
 }));
 document.getElementById('year').textContent = new Date().getFullYear();
+
+
+// Navegación activa: ayuda a que el visitante sepa en qué sección está.
+const sections = [...document.querySelectorAll('main section[id]')];
+const navLinks = [...document.querySelectorAll('.main-nav a')];
+const sectionObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+    }
+  });
+}, { rootMargin: '-35% 0px -55% 0px' });
+sections.forEach(section => sectionObserver.observe(section));
+
+// Detalle rápido de producto en modal.
+const productModal = document.getElementById('productModal');
+const modalTitle = document.getElementById('modalTitle');
+const modalCategory = document.getElementById('modalCategory');
+const modalDescription = document.getElementById('modalDescription');
+const modalWhatsapp = document.getElementById('modalWhatsapp');
+function openProductModal(card) {
+  const title = card.querySelector('h3').textContent;
+  const category = card.dataset.category.toUpperCase();
+  modalTitle.textContent = title;
+  modalCategory.textContent = category;
+  modalDescription.textContent = `${card.querySelector('p').textContent}. Consultá tallas, colores, precios y disponibilidad directamente con Fuera de Juego.`;
+  modalWhatsapp.href = whatsappUrl(title);
+  productModal.hidden = false;
+  document.body.style.overflow = 'hidden';
+  productModal.querySelector('[data-close-modal]').focus();
+}
+function closeProductModal() { productModal.hidden = true; document.body.style.overflow = ''; }
+document.querySelectorAll('.product-card').forEach(card => {
+  card.addEventListener('click', event => {
+    if (!event.target.closest('.product-query')) openProductModal(card);
+  });
+});
+document.querySelectorAll('[data-close-modal]').forEach(item => item.addEventListener('click', closeProductModal));
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && !productModal.hidden) closeProductModal(); });
+
+const googleProfileLink = document.getElementById('googleProfileLink');
+if (GOOGLE_PROFILE_URL) { googleProfileLink.href = GOOGLE_PROFILE_URL; }
+else { googleProfileLink.addEventListener('click', event => { event.preventDefault(); alert('El equipo debe pegar aquí el enlace oficial del Perfil de Negocio de Google cuando el propietario lo confirme.'); }); }
