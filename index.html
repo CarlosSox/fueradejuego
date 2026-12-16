@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Encontrá camisetas deportivas de fútbol, MLB, NBA y Fórmula 1 en Fuera de Juego. Explorá el catálogo y consultá disponibilidad por WhatsApp.">
+  <meta name="keywords" content="Fuera de Juego, camisetas deportivas, camisetas de fútbol, jerseys, MLB, NBA, Fórmula 1, Nicaragua">
+  <meta name="author" content="Equipo Fuera de Juego">
+  <meta property="og:title" content="Fuera de Juego | Tu pasión, tu camiseta">
+  <meta property="og:description" content="Camisetas y cultura deportiva en un solo lugar. Explorá nuestro catálogo.">
+  <meta property="og:type" content="website">
+  <title>Fuera de Juego | Camisetas deportivas</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="announcement">VIVÍ EL DEPORTE. VESTÍ TU PASIÓN. <span>•</span> CONSULTÁ POR TU CAMISETA FAVORITA</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Fuera de Juego, inicio">
+      <span class="brand-mark">FJ</span><span class="brand-name">FUERA <b>DE JUEGO</b><small>SPORTS CULTURE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a><a href="#categorias">Categorías</a><a href="#catalogo">Catálogo</a><a href="#nosotros">Nosotros</a><a href="#contacto" class="nav-cta">Contactanos <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PARA QUIENES VIVEN EL DEPORTE</p>
+        <h1>LA PASIÓN<br>NO TIENE <em>LÍMITES.</em></h1>
+        <p class="hero-text">De la cancha a la pista. Encontrá camisetas que representan tus colores, tus equipos y tu forma de vivir el deporte.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#catalogo">Explorar catálogo <span>↗</span></a><a class="text-link" href="#categorias">Ver categorías <span>↓</span></a></div>
+        <div class="hero-stats"><div><strong>04</strong><span>UNIVERSOS<br>DEPORTIVOS</span></div><i></i><div><strong>01</strong><span>SOLO LUGAR<br>PARA TU PASIÓN</span></div></div>
+      </div>
+      <div class="hero-art" aria-label="Composición gráfica deportiva">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-number">01<span>/04</span></div>
+        <div class="jersey jersey-back"></div><div class="jersey jersey-front"><span class="jersey-collar"></span><b>FJ</b><small>SPORTS</small><span class="jersey-stripe"></span></div>
+        <div class="hero-sticker">PLAY<br>YOUR<br>GAME</div>
+        <div class="hero-caption">CAMISETAS · CULTURA · DEPORTE</div>
+      </div>
+      <div class="hero-bottom"><span>MANAGUA, NICARAGUA</span><span>SCROLL PARA DESCUBRIR ↓</span></div>
+    </section>
+
+    <section class="category-section section-pad" id="categorias">
+      <div class="section-heading"><div><p class="eyebrow">01 / NUESTRAS CATEGORÍAS</p><h2>UN MUNDO DE<br><em>AFICIÓN.</em></h2></div><p class="section-intro">Cuatro formas distintas de sentir la competencia. Elegí tu deporte y encontrá los colores que te representan.</p></div>
+      <div class="category-grid">
+        <a class="category-card cat-football" href="#catalogo" data-jump="futbol"><span class="cat-index">01</span><div class="cat-icon">⚽</div><div><h3>FÚTBOL</h3><p>Clubes y selecciones</p></div><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-mlb" href="#catalogo" data-jump="mlb"><span class="cat-index">02</span><div class="cat-icon">⚾</div><div><h3>MLB</h3><p>Béisbol y tradición</p></div><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-nba" href="#catalogo" data-jump="nba"><span class="cat-index">03</span><div class="cat-icon">🏀</div><div><h3>NBA</h3><p>Basket y cultura</p></div><span class="cat-arrow">↗</span></a>
+        <a class="category-card cat-f1" href="#catalogo" data-jump="f1"><span class="cat-index">04</span><div class="cat-icon">🏁</div><div><h3>FÓRMULA 1</h3><p>Velocidad y equipos</p></div><span class="cat-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="catalog-section section-pad" id="catalogo">
+      <div class="section-heading catalog-heading"><div><p class="eyebrow">02 / SELECCIÓN DE LA CASA</p><h2>ENCONTRÁ<br><em>TU EQUIPO.</em></h2></div><p class="section-intro">Explorá algunos modelos de referencia. Consultá tallas, precios y disponibilidad antes de realizar tu pedido.</p></div>
+      <div class="catalog-toolbar"><div class="filters" role="group" aria-label="Filtrar productos"><button class="filter-btn active" data-filter="todos">Todos</button><button class="filter-btn" data-filter="futbol">Fútbol</button><button class="filter-btn" data-filter="mlb">MLB</button><button class="filter-btn" data-filter="nba">NBA</button><button class="filter-btn" data-filter="f1">F1</button></div><label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Buscar camiseta..." aria-label="Buscar camiseta"></label></div>
+      <div class="product-grid" id="productGrid" aria-live="polite">
+        <article class="product-card" data-category="futbol" data-name="camiseta selección argentina fútbol"><div class="product-visual visual-argentina"><span class="product-tag">FÚTBOL</span><div class="shirt shirt-blue"><b>10</b></div><span class="visual-label">SELECCIONES</span></div><div class="product-info"><div><h3>Selecciones nacionales</h3><p>Modelos de referencia</p></div><span class="product-arrow">↗</span></div><button class="product-query" data-product="Selecciones nacionales">Consultar disponibilidad</button></article>
+        <article class="product-card" data-category="futbol" data-name="camiseta clubes fútbol equipos"><div class="product-visual visual-club"><span class="product-tag">FÚTBOL</span><div class="shirt shirt-dark"><b>FC</b></div><span class="visual-label">CLUBES</span></div><div class="product-info"><div><h3>Camisetas de clubes</h3><p>Equipos nacionales e internacionales</p></div><span class="product-arrow">↗</span></div><button class="product-query" data-product="Camisetas de clubes">Consultar disponibilidad</button></article>
+        <article class="product-card" data-category="mlb" data-name="camiseta jersey mlb béisbol"><div class="product-visual visual-mlb"><span class="product-tag">MLB</span><div class="shirt shirt-white"><b>27</b></div><span class="visual-label">BASEBALL CULTURE</span></div><div class="product-info"><div><h3>Jerseys de béisbol</h3><p>Inspiración MLB</p></div><span class="product-arrow">↗</span></div><button class="product-query" data-product="Jerseys de béisbol MLB">Consultar disponibilidad</button></article>
+        <article class="product-card" data-category="nba" data-name="camiseta jersey nba baloncesto"><div class="product-visual visual-nba"><span class="product-tag">NBA</span><div class="shirt shirt-red"><b>23</b></div><span class="visual-label">BASKET CULTURE</span></div><div class="product-info"><div><h3>Jerseys de baloncesto</h3><p>Inspiración NBA</p></div><span class="product-arrow">↗</span></div><button class="product-query" data-product="Jerseys de baloncesto NBA">Consultar disponibilidad</button></article>
+        <article class="product-card" data-category="f1" data-name="camiseta fórmula 1 f1 racing"><div class="product-visual visual-f1"><span class="product-tag">F1</span><div class="racing-shirt"><b>RACE</b><small>TEAM</small></div><span class="visual-label">MOTORSPORT</span></div><div class="product-info"><div><h3>Racing & motorsport</h3><p>Inspiración Fórmula 1</p></div><span class="product-arrow">↗</span></div><button class="product-query" data-product="Ropa de Fórmula 1">Consultar disponibilidad</button></article>
+        <article class="product-card" data-category="futbol" data-name="camiseta retro fútbol vintage"><div class="product-visual visual-retro"><span class="product-tag">FÚTBOL</span><div class="shirt shirt-cream"><b>RETRO</b></div><span class="visual-label">EDICIÓN RETRO</span></div><div class="product-info"><div><h3>Estilo retro</h3><p>Diseños clásicos</p></div><span class="product-arrow">↗</span></div><button class="product-query" data-product="Camisetas estilo retro">Consultar disponibilidad</button></article>
+      </div>
+      <p class="catalog-note">* Imágenes y modelos gráficos ilustrativos para la presentación académica. El inventario, las marcas, los precios y la disponibilidad deben confirmarse con el negocio.</p>
+      <div class="empty-state" id="emptyState" hidden>No encontramos resultados. Probá con otra búsqueda o categoría.</div>
+    </section>
+
+    <section class="manifesto" id="nosotros"><div class="manifesto-mark">FJ</div><div class="manifesto-content"><p class="eyebrow">03 / NUESTRA ESENCIA</p><h2>NO ES SOLO<br>UNA CAMISETA.<br><em>ES IDENTIDAD.</em></h2><p>Fuera de Juego conecta a los aficionados con aquello que los mueve: sus equipos, sus colores y los momentos que hacen especial cada competencia. Una propuesta digital para descubrir opciones deportivas y consultar de forma sencilla.</p><a class="btn btn-light" href="#contacto">Hablemos de deporte <span>↗</span></a></div><div class="manifesto-side">FAN<br>FIRST<br>ALWAYS</div></section>
+
+    <section class="contact-section section-pad" id="contacto"><div class="contact-left"><p class="eyebrow">04 / CONTACTO</p><h2>¿LISTO PARA<br><em>JUGAR?</em></h2><p>Escribinos para consultar por modelos, tallas y disponibilidad. Encontrá tu próxima camiseta favorita.</p><a class="btn btn-primary" id="whatsappMain" href="#" target="_blank" rel="noopener">Consultar por WhatsApp <span>↗</span></a></div><div class="contact-card"><div class="contact-card-top"><span>FUERA DE JUEGO</span><span>NICARAGUA 🇳🇮</span></div><div class="contact-ball">✳</div><h3>LA PASIÓN<br>SE COMPARTE.</h3><p>Seguinos en redes sociales y descubrí las novedades del mundo deportivo.</p><div class="social-links"><a href="#" aria-label="Instagram pendiente de configurar">INSTAGRAM ↗</a><a href="#" aria-label="Facebook pendiente de configurar">FACEBOOK ↗</a></div><small class="pending-data">Enlaces y datos de contacto pendientes de validación por el equipo.</small></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">FJ</span><span class="brand-name">FUERA <b>DE JUEGO</b><small>SPORTS CULTURE</small></span></a><p>Tu pasión, tu camiseta.</p><span>© <span id="year"></span> FUERA DE JUEGO. PROYECTO ACADÉMICO.</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
